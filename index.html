@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Real-Time Leaderboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>⚡ REAL-TIME ARENA LEADERBOARD</h1>
+
+  <div class="controls">
+    <button onclick="addRandom()">➕ Spawn Player</button>
+    <button onclick="startSimulation()">▶ Start Live Match</button>
+    <button onclick="stopSimulation()">⛔ Stop</button>
+  </div>
+
+  <div class="status" id="status">Status: Waiting...</div>
+
+  <div class="podium" id="podium"></div>
+
+  <div id="board"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
